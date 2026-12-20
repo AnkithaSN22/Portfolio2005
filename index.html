@@ -6,38 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <meta name="description" content="Portfolio of Ankitha S N - Computer Science and Design Engineer, Full-Stack Developer, and Cybersecurity & AI Explorer.">
     <meta name="author" content="Ankitha S N">
-    <meta name="theme-color" content="#0d1720">
+    <meta name="theme-color" content="#0A0D14">
 
     <title>Ankitha S N | Portfolio & Resume</title>
 
-    <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans (Squarespace Editorial Aesthetic) -->
+    <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & Instrument Serif (Editorial Tech Aesthetic) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
         :root {
-            --hero-ink: #0d1720;
-            --hero-dark: #121e2a;
-            --hero-blue: #1f6feb;
-            --hero-mint: #6ee7b7;
-            --hero-mint-dark: #10b981;
-            --hero-mint-light: #ecfdf5;
-            --hero-paper: #f8fafc;
-            --border-subtle: rgba(22, 38, 54, 0.08);
-            --border-hover: rgba(110, 231, 183, 0.45);
-            --text-muted: #64748b;
-            --text-heading: #0f172a;
+            --hero-ink: #F1F5F9;
+            --hero-dark: #111622;
+            --hero-blue: #6366F1;
+            --hero-mint: #F59E0B;
+            --hero-mint-dark: #D97706;
+            --hero-mint-light: rgba(245, 158, 11, 0.15);
+            --hero-paper: #0A0D14;
+            --card-bg: #111622;
+            --accent-emerald: #10B981;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-hover: rgba(99, 102, 241, 0.45);
+            --text-muted: #94A3B8;
+            --text-heading: #F8FAFC;
             --font-main: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
             --font-display: 'Space Grotesk', var(--font-main);
+            --font-serif: 'Instrument Serif', Georgia, serif;
             --ease-sq: cubic-bezier(0.16, 1, 0.3, 1);
             --ease-in-out-sq: cubic-bezier(0.65, 0, 0.35, 1);
-            --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.04);
-            --shadow-md: 0 16px 40px rgba(15, 23, 42, 0.07);
-            --shadow-lg: 0 24px 64px rgba(15, 23, 42, 0.11);
+            --shadow-sm: 0 4px 16px rgba(10, 13, 20, 0.04);
+            --shadow-md: 0 16px 40px rgba(10, 13, 20, 0.07);
+            --shadow-lg: 0 24px 64px rgba(10, 13, 20, 0.12);
         }
 
         *, *::before, *::after {
@@ -70,8 +73,15 @@
         }
 
         ::selection {
-            background: #a7f3d0;
-            color: #064e3b;
+            background: rgba(91, 70, 246, 0.2);
+            color: #0A0D14;
+        }
+
+        .serif-italic {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            letter-spacing: 0.01em;
         }
 
         /* ========== SCROLL PROGRESS BAR ========== */
@@ -211,9 +221,9 @@
             top: 0;
             z-index: 1040;
             width: 100%;
-            background: rgba(248, 250, 252, 0.94);
-            border-bottom: 1px solid var(--border-subtle);
-            box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
+            background: rgba(10, 13, 20, 0.88);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             transition: all 0.3s ease;
@@ -224,13 +234,17 @@
         }
 
         .resume-nav .navbar-brand {
-            color: var(--hero-ink);
+            color: #F8FAFC;
             font-family: var(--font-display);
             font-size: 1.15rem;
             font-weight: 700;
             letter-spacing: -0.02em;
             display: inline-flex;
             align-items: center;
+        }
+
+        .resume-nav .navbar-brand:hover {
+            color: #FFFFFF;
         }
 
         .resume-nav .brand-mark {
@@ -240,10 +254,10 @@
             margin-right: 8px;
             place-items: center;
             border-radius: 9px;
-            background: linear-gradient(135deg, #121e2a, #1f6feb);
-            color: var(--hero-mint);
+            background: linear-gradient(135deg, #4F46E5, #6366F1);
+            color: #FFFFFF;
             font-weight: 800;
-            box-shadow: 0 4px 14px rgba(31, 111, 235, 0.28);
+            box-shadow: 0 4px 14px rgba(99, 102, 241, 0.38);
             transition: transform 0.3s var(--ease-sq);
             flex-shrink: 0;
         }
@@ -258,12 +272,12 @@
             gap: 6px;
             padding: 4px 10px;
             margin-left: 10px;
-            background: #ecfdf5;
-            border: 1px solid #a7f3d0;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.35);
             border-radius: 999px;
             font-size: 0.74rem;
             font-weight: 700;
-            color: #065f46;
+            color: #6EE7B7;
         }
 
         .status-dot {
@@ -280,7 +294,7 @@
         }
 
         .resume-nav .nav-link {
-            color: #475569;
+            color: #CBD5E1;
             font-size: 0.92rem;
             font-weight: 650;
             padding: 0.5rem 0.85rem !important;
@@ -290,14 +304,14 @@
 
         .resume-nav .nav-link:hover,
         .resume-nav .nav-link:focus {
-            color: var(--hero-blue);
-            background: #eef4ff;
+            color: #FFFFFF;
+            background: rgba(99, 102, 241, 0.16);
             transform: translateY(-1px);
         }
 
         .resume-nav .nav-link.active {
-            color: #1254b0;
-            background: #e2edfd;
+            color: #A5B4FC;
+            background: rgba(99, 102, 241, 0.22);
             font-weight: 700;
         }
 
@@ -307,31 +321,31 @@
             gap: 6px;
             padding: 7px 15px;
             border-radius: 10px;
-            background: linear-gradient(135deg, #121e2a, #1b3d56);
-            color: #6ee7b7 !important;
+            background: linear-gradient(135deg, #4F46E5, #6366F1);
+            color: #FFFFFF !important;
             font-size: 0.85rem;
             font-weight: 700;
-            border: 1px solid rgba(110, 231, 183, 0.3);
+            border: 1px solid rgba(165, 180, 252, 0.35);
             transition: all 0.3s var(--ease-sq);
             text-decoration: none;
             cursor: pointer;
         }
 
         .nav-chat-btn:hover {
-            background: #1f6feb;
+            background: #4338CA;
             color: #fff !important;
-            border-color: #1f6feb;
+            border-color: #818CF8;
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(31, 111, 235, 0.35);
+            box-shadow: 0 6px 18px rgba(99, 102, 241, 0.4);
         }
 
         @media (max-width: 991.98px) {
             .resume-nav .navbar-collapse {
                 margin: 0.4rem 0 0.85rem;
                 padding: 0.95rem;
-                border: 1px solid var(--border-subtle);
+                border: 1px solid rgba(255, 255, 255, 0.1);
                 border-radius: 16px;
-                background: rgba(255, 255, 255, 0.98);
+                background: #111622;
                 box-shadow: var(--shadow-md);
             }
             .resume-nav .nav-link { margin: 3px 0 !important; }
@@ -349,10 +363,10 @@
             min-height: 590px;
             display: flex;
             align-items: center;
-            background: radial-gradient(ellipse at 15% 20%, rgba(31, 111, 235, 0.28) 0%, transparent 45%),
-                        radial-gradient(ellipse at 85% 80%, rgba(16, 185, 129, 0.22) 0%, transparent 45%),
-                        radial-gradient(circle at 50% 50%, rgba(18, 30, 42, 0.75) 0%, transparent 100%),
-                        #0d1720;
+            background: radial-gradient(ellipse at 12% 18%, rgba(91, 70, 246, 0.34) 0%, transparent 48%),
+                        radial-gradient(ellipse at 88% 82%, rgba(245, 158, 11, 0.2) 0%, transparent 45%),
+                        radial-gradient(circle at 50% 50%, rgba(17, 22, 34, 0.85) 0%, transparent 100%),
+                        #0A0D14;
             padding: 3.5rem 0 4rem;
         }
 
@@ -702,12 +716,11 @@
             width: 100%;
             height: 100%;
             min-height: 380px;
-            max-height: 480px;
             object-fit: cover;
             object-position: center 22%;
-            border: 1px solid rgba(255, 255, 255, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.18);
             border-radius: 20px;
-            box-shadow: 0 16px 36px rgba(5, 20, 35, 0.25);
+            box-shadow: 0 16px 36px rgba(5, 20, 35, 0.35);
         }
 
         .about-photo-caption {
@@ -1163,44 +1176,80 @@
         /* ========== PROJECT MODALS ========== */
         .project-modal {
             overflow: hidden;
-            border: 1px solid var(--border-subtle);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 26px;
-            background: #fff;
-            box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+            background: #111622;
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
         }
 
         .project-modal .modal-header {
-            border-bottom: 1px solid #e2e8f0;
-            background: linear-gradient(110deg, #f0fdf4, #f8fafc);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            background: linear-gradient(110deg, #161D2E, #111622);
             padding: 1.3rem 1.7rem;
         }
 
         .project-modal .modal-title {
-            color: var(--hero-ink);
+            color: #F8FAFC;
             font-family: var(--font-display);
             font-weight: 800;
         }
 
         .project-modal .modal-body {
             padding: clamp(1.5rem, 3.5vw, 2.3rem);
+            background: #111622;
         }
 
         .project-modal h5 {
-            color: #0f172a;
+            color: #F8FAFC;
             font-weight: 750;
             font-size: 1.05rem;
             margin: 1.3rem 0 0.5rem;
         }
 
-        .project-modal .modal-body > h5:first-child { margin-top: 0; }
-        .project-modal p, .project-modal li { color: #475569; line-height: 1.75; }
+        .project-modal .modal-body > h5:first-child {
+            margin-top: 0;
+            color: #A5B4FC;
+            font-size: 1.1rem;
+        }
+        .project-modal p, .project-modal li { color: #CBD5E1; line-height: 1.75; }
         .project-modal ul { padding-left: 1.25rem; }
         .project-modal li::marker { color: #10b981; }
-        .project-modal hr { border-color: #e2e8f0; opacity: 1; }
+        .project-modal hr { border-color: rgba(255, 255, 255, 0.12); opacity: 1; }
         .project-modal .modal-footer {
-            border-top: 1px solid #e2e8f0;
-            background: #f8fafc;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            background: #0D121C;
             padding: 1rem 1.7rem;
+        }
+
+        .project-modal .btn-dark {
+            background: rgba(99, 102, 241, 0.18);
+            border: 1px solid rgba(99, 102, 241, 0.45);
+            color: #E0E7FF;
+            border-radius: 10px;
+            padding: 9px 18px;
+            font-weight: 650;
+            transition: all 0.25s var(--ease-sq);
+        }
+
+        .project-modal .btn-dark:hover {
+            background: #4F46E5;
+            border-color: #6366F1;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        .project-modal .modal-footer .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #F8FAFC;
+            border-radius: 10px;
+            padding: 8px 18px;
+            font-weight: 650;
+        }
+
+        .project-modal .modal-footer .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.16);
+            color: #FFFFFF;
         }
 
         .internship-certificate img {
@@ -2175,6 +2224,221 @@
                 filter: none !important;
             }
         }
+        /* ========== DARK THEME OVERRIDES ========== */
+        .stat-strip,
+        .about-section,
+        .education-section,
+        .internship-section,
+        .skills-section,
+        .projects-section,
+        .certifications-section,
+        .journey-section,
+        .contact-section,
+        .faq-section,
+        .resume-download-section {
+            background: #0A0D14 !important;
+            color: var(--hero-ink);
+        }
+
+        .about-section {
+            background: linear-gradient(180deg, #0A0D14 0%, #0E131F 50%, #0A0D14 100%) !important;
+        }
+
+        .about-card,
+        .education-language-card,
+        .internship-card,
+        .skill-card,
+        .project-card,
+        .certificate-card,
+        .achievement-card:not(.featured),
+        .journey-card,
+        .contact-form-card,
+        .faq-item,
+        .project-modal,
+        .modal-content {
+            background: #111622 !important;
+            border-color: rgba(255, 255, 255, 0.08) !important;
+            color: #E2E8F0 !important;
+        }
+
+        .stat-item {
+            background: transparent !important;
+            border: none !important;
+        }
+
+        .project-details-btn {
+            background: rgba(99, 102, 241, 0.16) !important;
+            border-color: rgba(99, 102, 241, 0.4) !important;
+            color: #E0E7FF !important;
+        }
+
+        .project-details-btn:hover {
+            background: #4F46E5 !important;
+            border-color: #6366F1 !important;
+            color: #FFFFFF !important;
+        }
+
+        .certificate-stop::after {
+            border-color: #0A0D14 !important;
+        }
+
+        .about-content p,
+        .education-language-card p,
+        .internship-copy,
+        .skill-card p,
+        .project-card p,
+        .certificate-provider,
+        .achievement-card:not(.featured) p,
+        .faq-item .accordion-body,
+        .modal-body p,
+        .modal-body li {
+            color: #94A3B8 !important;
+        }
+
+        .fact-box,
+        .language-chip,
+        .internship-badges span,
+        .skill-chip,
+        .filter-chip:not(.active),
+        .project-tags span,
+        .about-meta-item,
+        .info-pill,
+        .skill-tag,
+        .tech-badge {
+            background: rgba(255, 255, 255, 0.04) !important;
+            border-color: rgba(255, 255, 255, 0.1) !important;
+            color: #E2E8F0 !important;
+        }
+
+        .fact-box strong {
+            color: #6EE7B7 !important;
+        }
+
+        .fact-box span,
+        .certificate-name,
+        .achievement-card h3,
+        .contact-form-card h3,
+        .about-meta-value,
+        .section-heading-title,
+        .about-content h2,
+        .education-language-card h3,
+        .skill-card .card-title,
+        .project-card .card-title,
+        .modal-title,
+        .faq-item .accordion-button {
+            color: #F8FAFC !important;
+        }
+
+        .about-tags span {
+            background: rgba(99, 102, 241, 0.16) !important;
+            border-color: rgba(99, 102, 241, 0.35) !important;
+            color: #C7D2FE !important;
+        }
+
+        .education-score,
+        .certificate-mark {
+            background: rgba(16, 185, 129, 0.14) !important;
+            border-color: rgba(16, 185, 129, 0.35) !important;
+            color: #6EE7B7 !important;
+        }
+
+        .project-modal .modal-header {
+            background: linear-gradient(110deg, #161D2E, #111622) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+
+        .project-modal .btn-close {
+            filter: invert(1) grayscale(100%) brightness(200%);
+        }
+
+        .contact-form-card .form-label {
+            color: #CBD5E1 !important;
+        }
+
+        .contact-form-card .form-control {
+            background: #161D2E !important;
+            border-color: rgba(255, 255, 255, 0.12) !important;
+            color: #F8FAFC !important;
+        }
+
+        .contact-form-card .form-control::placeholder {
+            color: #64748B !important;
+        }
+
+        .faq-item .accordion-button {
+            background: #111622 !important;
+        }
+
+        .faq-item .accordion-button::after {
+            filter: invert(1);
+        }
+
+        .faq-item .accordion-button:not(.collapsed) {
+            background: #161D2E !important;
+            color: #A5B4FC !important;
+        }
+
+        .about-photo-caption {
+            background: rgba(17, 22, 34, 0.88) !important;
+            border-color: rgba(255, 255, 255, 0.2) !important;
+            color: #F8FAFC !important;
+        }
+
+        .chatbot-window,
+        .chatbot-input-area {
+            background: #111622 !important;
+            border-color: rgba(255, 255, 255, 0.12) !important;
+        }
+
+        .chatbot-messages,
+        .chat-suggestions {
+            background: #0D121C !important;
+            border-color: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        .chat-msg.bot .chat-bubble {
+            background: #1A2234 !important;
+            color: #E2E8F0 !important;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .chat-chip {
+            background: #161D2E !important;
+            color: #CBD5E1 !important;
+            border-color: rgba(255, 255, 255, 0.12) !important;
+        }
+
+        .chatbot-input {
+            background: #161D2E !important;
+            color: #F8FAFC !important;
+            border-color: rgba(255, 255, 255, 0.12) !important;
+        }
+
+        .chatbot-callout {
+            background: #161D2E !important;
+            color: #F8FAFC !important;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .typing-indicator {
+            background: #1A2234 !important;
+            border-color: rgba(255, 255, 255, 0.1) !important;
+        }
+
+        .typing-dot:nth-child(3) {
+            background: #F59E0B !important;
+        }
+
+        .chat-action-btn-pill {
+            background: rgba(16, 185, 129, 0.15) !important;
+            border-color: rgba(16, 185, 129, 0.35) !important;
+            color: #6EE7B7 !important;
+        }
+
+        .chat-action-btn-pill:hover {
+            background: #10B981 !important;
+            color: #0A0D14 !important;
+        }
     </style>
 </head>
 
@@ -2190,7 +2454,7 @@
     <div class="site-toast" id="siteToast" role="status" aria-live="polite"></div>
 
     <!-- ==================== NAVIGATION ==================== -->
-    <nav class="navbar navbar-expand-lg resume-nav" id="mainNavbar">
+    <nav class="navbar navbar-expand-lg navbar-dark resume-nav" id="mainNavbar">
         <div class="container">
             <a class="navbar-brand" href="#top" aria-label="Ankitha S N Portfolio Home">
                 <span class="brand-mark">A</span> Ankitha S N
@@ -2200,7 +2464,7 @@
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#resumeNavigation" aria-controls="resumeNavigation" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" style="filter: invert(15%) sepia(20%) saturate(1000%) hue-rotate(170deg);"></span>
+                <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse justify-content-end" id="resumeNavigation">
@@ -2232,8 +2496,8 @@
                         <div class="hero-photo-wrap">
                             <img src="images/hero-creative-tech.png" class="hero-photo sq-img-zoom" alt="Creative Tech visual by Ankitha S N">
                         </div>
-                        <div class="skill-float skill-java" data-parallax-speed="0.06"><span>✦</span>Java &amp; Python</div>
-                        <div class="skill-float skill-ai" data-parallax-speed="-0.04"><span>✦</span>AI / ML</div>
+                        <div class="skill-float skill-java" data-parallax-speed="0.06"><span>✦</span>Python &amp; AI</div>
+                        <div class="skill-float skill-ai" data-parallax-speed="-0.04"><span>✦</span>UI/UX &amp; Figma</div>
                         <div class="skill-float skill-python" data-parallax-speed="0.08"><span>✦</span>Full-Stack Dev</div>
                         <div class="skill-float skill-sec" data-parallax-speed="-0.06"><span>✦</span>Cybersecurity</div>
                     </div>
@@ -2255,7 +2519,7 @@
 
                     <!-- Dynamic Typewriter Text -->
                     <div class="typewriter-wrap mb-3 sq-reveal sq-delay-1">
-                        <span id="typewriterText">Full-Stack Developer</span>
+                        <span id="typewriterText">Python Developer &amp; AI Builder</span>
                         <span class="typewriter-cursor"></span>
                     </div>
 
@@ -2266,8 +2530,8 @@
                     </div>
 
                     <div class="hero-skill-list mb-4 sq-reveal sq-delay-2" aria-label="Featured technical skills">
-                        <span>☕ Java</span>
                         <span>🐍 Python</span>
+                        <span>🎨 Figma &amp; UI/UX</span>
                         <span>🌐 Full-Stack Web</span>
                         <span>🤖 Machine Learning</span>
                         <span>🔐 Network Security</span>
@@ -2295,7 +2559,7 @@
         <div class="container">
             <div class="row g-3 justify-content-center">
                 <div class="col-6 col-md-3 stat-item sq-reveal">
-                    <div class="stat-number" data-count="8.46" data-decimals="2">8.46</div>
+                    <div class="stat-number" data-count="8.36" data-decimals="2">8.36</div>
                     <div class="stat-label">CGPA / 10 · VTU</div>
                 </div>
                 <div class="col-6 col-md-3 stat-item sq-reveal sq-delay-1">
@@ -2335,7 +2599,7 @@
                                 I’m Ankitha, a Computer Science and Design undergraduate at SJC Institute of Technology (affiliated with Visvesvaraya Technological University). I enjoy turning ideas into useful, well-crafted applications that solve real-world problems.
                             </p>
                             <p class="mb-3">
-                                My technical interests bridge Java, Python, SQL, modern web applications, artificial intelligence, and cybersecurity. I’ve gained hands-on experience through internships, hackathons, and personal projects focusing on intrusion detection and generative AI.
+                                My technical interests bridge Python (my primary coding language), UI/UX design in Figma, modern web applications, artificial intelligence, SQL, and cybersecurity. I’ve gained hands-on experience through internships, hackathons, and personal projects focusing on intrusion detection, intuitive interfaces, and generative AI.
                             </p>
 
                             <!-- Quick facts boxes -->
@@ -2354,15 +2618,15 @@
                                 </div>
                                 <div class="fact-box">
                                     <strong>Core Passion</strong>
-                                    <span>AI, Security &amp; Web</span>
+                                    <span>Python, UI/UX &amp; AI</span>
                                 </div>
                             </div>
 
                             <div class="about-tags" aria-label="Areas of interest">
-                                <span>Software Development</span>
+                                <span>Python Development</span>
+                                <span>UI/UX Design &amp; Figma</span>
                                 <span>AI &amp; Machine Learning</span>
                                 <span>Cybersecurity</span>
-                                <span>Product Design</span>
                             </div>
                         </div>
                     </div>
@@ -2386,7 +2650,7 @@
                             <p class="text-secondary mb-2">SJC Institute of Technology, Chickballapur, Karnataka</p>
                             <p class="mb-3">Visvesvaraya Technological University (VTU) <span class="badge bg-light text-dark border ms-1">2023–2027</span></p>
                             <span class="education-score">
-                                <span>🏆</span> Cumulative GPA: <strong>8.46 / 10</strong>
+                                <span>🏆</span> Cumulative GPA: <strong>8.36 / 10</strong>
                             </span>
                         </div>
                     </div>
@@ -2459,11 +2723,11 @@
                     <div class="card skill-card sq-card-interactive">
                         <div class="card-body">
                             <h3 class="card-title mb-3">Programming</h3>
+                            <span class="skill-chip" data-filter="Python" title="Click to filter projects with Python">Python ★</span>
+                            <span class="skill-chip" title="Click to filter projects with JavaScript">JavaScript</span>
+                            <span class="skill-chip" title="Click to filter projects with Java">Java</span>
                             <span class="skill-chip" title="Click to filter projects with C">C</span>
                             <span class="skill-chip" title="Click to filter projects with C++">C++</span>
-                            <span class="skill-chip" title="Click to filter projects with Java">Java</span>
-                            <span class="skill-chip" title="Click to filter projects with Python">Python</span>
-                            <span class="skill-chip" title="Click to filter projects with JavaScript">JavaScript</span>
                         </div>
                     </div>
                 </div>
@@ -2472,13 +2736,13 @@
                 <div class="col-md-4 sq-reveal sq-delay-1">
                     <div class="card skill-card sq-card-interactive">
                         <div class="card-body">
-                            <h3 class="card-title mb-3">Web &amp; Database</h3>
+                            <h3 class="card-title mb-3">Web, UI/UX &amp; Database</h3>
+                            <span class="skill-chip">Figma</span>
+                            <span class="skill-chip">UI/UX Design</span>
                             <span class="skill-chip">HTML5</span>
                             <span class="skill-chip">CSS3</span>
-                            <span class="skill-chip">JavaScript</span>
                             <span class="skill-chip">SQL</span>
                             <span class="skill-chip">MySQL</span>
-                            <span class="skill-chip">DBMS</span>
                         </div>
                     </div>
                 </div>
@@ -2490,10 +2754,10 @@
                             <h3 class="card-title mb-3">Technologies &amp; Tools</h3>
                             <span class="skill-chip">Machine Learning</span>
                             <span class="skill-chip">Network Security</span>
-                            <span class="skill-chip">Git</span>
-                            <span class="skill-chip">GitHub</span>
-                            <span class="skill-chip">Figma</span>
+                            <span class="skill-chip">Wireframing &amp; Prototyping</span>
+                            <span class="skill-chip">Git &amp; GitHub</span>
                             <span class="skill-chip">Stable Diffusion</span>
+                            <span class="skill-chip">DBMS</span>
                         </div>
                     </div>
                 </div>
@@ -2808,7 +3072,7 @@
                     </h3>
                     <div id="faqSkills" class="accordion-collapse collapse show" aria-labelledby="faqSkillsHeading" data-bs-parent="#resumeFaq">
                         <div class="accordion-body">
-                            My primary skills include Java, Python, C, C++, JavaScript, HTML5, CSS3, SQL, MySQL, and DBMS. In specialized domains, I work with Machine Learning algorithms (XGBoost, Random Forest, CNN), Network Security &amp; penetration testing tools (Nmap, John the Ripper, Kali Linux), Git/GitHub, and Figma for UI design.
+                            My primary coding language is <strong>Python</strong>, alongside JavaScript, Java, C, C++, HTML5, CSS3, SQL, MySQL, and DBMS. On the design side, I use <strong>Figma</strong> for UI/UX design, wireframing, and interactive prototyping. In specialized domains, I work with Machine Learning algorithms (XGBoost, Random Forest, CNN) and Network Security tools (Nmap, John the Ripper, Kali Linux).
                         </div>
                     </div>
                 </div>
@@ -3312,10 +3576,10 @@
         var typewriterEl = $('#typewriterText');
         if (typewriterEl && !reduceMotion) {
             var roles = [
+                'Python Developer & AI Builder',
+                'UI/UX Designer (Figma)',
                 'Computer Science & Design Engineer',
-                'Full-Stack Developer',
-                'Cybersecurity Explorer',
-                'AI & Machine Learning Enthusiast'
+                'Cybersecurity Explorer'
             ];
             var roleIdx = 0;
             var charIdx = 0;
@@ -3448,7 +3712,7 @@
         }
 
         $$('.skill-chip').forEach(function (chip) {
-            var name = chip.textContent.trim();
+            var name = chip.getAttribute('data-filter') || chip.textContent.trim();
             if (filterNames.indexOf(name) === -1) { return; }
             var goToProjects = function () {
                 setFilter(name);
@@ -3791,12 +4055,12 @@
                 };
             }
 
-            if (q.indexOf('skill') !== -1 || q.indexOf('tech') !== -1 || q.indexOf('stack') !== -1 || q.indexOf('language') !== -1 || q.indexOf('python') !== -1 || q.indexOf('java') !== -1) {
+            if (q.indexOf('skill') !== -1 || q.indexOf('tech') !== -1 || q.indexOf('stack') !== -1 || q.indexOf('language') !== -1 || q.indexOf('python') !== -1 || q.indexOf('java') !== -1 || q.indexOf('figma') !== -1 || q.indexOf('ui') !== -1 || q.indexOf('ux') !== -1) {
                 return {
-                    text: "Ankitha's core technical toolkit includes:\n\n" +
-                          "• **Programming**: Java, Python, C, C++, JavaScript\n" +
-                          "• **Web & DB**: HTML5, CSS3, JavaScript, SQL, MySQL, DBMS\n" +
-                          "• **Specialized**: Machine Learning, Network Security, Git, GitHub, Figma, Stable Diffusion.",
+                    text: "Ankitha's core technical & design toolkit includes:\n\n" +
+                          "• **Programming**: **Python** (Primary), JavaScript, Java, C, C++\n" +
+                          "• **UI/UX & Web**: Figma, UI/UX Design, Wireframing & Prototyping, HTML5, CSS3, SQL, MySQL\n" +
+                          "• **Specialized**: Machine Learning, Network Security, Git, GitHub, Stable Diffusion.",
                     actions: [
                         { text: '🛠️ Jump to Skills Section', action: 'scroll', target: '#skills' },
                         { text: '💻 See Safe-Net Project', action: 'modal', target: '#safeNet' }
@@ -3810,7 +4074,7 @@
                           "• **Degree**: B.E. in Computer Science and Design (2023–2027)\n" +
                           "• **College**: SJC Institute of Technology, Chickballapur, Karnataka\n" +
                           "• **Affiliation**: Visvesvaraya Technological University (VTU)\n" +
-                          "• **CGPA**: **8.46 / 10**",
+                          "• **CGPA**: **8.36 / 10**",
                     actions: [
                         { text: '🎓 View Education Card', action: 'scroll', target: '#academics' }
                     ]
@@ -3881,7 +4145,7 @@
             }
 
             return {
-                text: "I can help with information about Ankitha's **projects** (Safe-Net IDS, Hotel Management, Word2Vision), **technical skills**, **Happieloop cybersecurity internship**, **education (VTU CGPA 8.46)**, or her **resume**.\n\nWhat would you like to explore?",
+                text: "I can help with information about Ankitha's **projects** (Safe-Net IDS, Hotel Management, Word2Vision), **technical skills**, **Happieloop cybersecurity internship**, **education (VTU CGPA 8.36)**, or her **resume**.\n\nWhat would you like to explore?",
                 actions: [
                     { text: '💻 Projects', query: 'Tell me about her projects' },
                     { text: '🛠️ Skills', query: 'What technical skills does she have?' },
